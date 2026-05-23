@@ -1,0 +1,30 @@
+<%- include('partials/header') %>
+
+<section class="page-header">
+    <h1>Contact Us</h1>
+    <p class="lead">We'd love to hear from you. Reach out anytime during working hours.</p>
+</section>
+
+<section class="contact-wrapper">
+    <div class="contact-info">
+        <h3>Get in touch</h3>
+        <p><strong>Email:</strong> hello@checkpoint.dev</p>
+        <p><strong>Phone:</strong> +1 (555) 123-4567</p>
+        <p><strong>Address:</strong> 123 Express Lane, Node City</p>
+    </div>
+
+    <form class="contact-form" action="#" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Your message" required></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+    </form>
+</section>
+
+<%- include('partials/footer') %>
